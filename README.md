@@ -20,9 +20,9 @@
 
 ![Status](https://img.shields.io/badge/status-%E6%AD%A3%E5%BC%8F%E7%89%88%20Stable-7C3AED)
 
-紫序是一款 iOS 应用，当前正式版为 **v5.3.0**，已于 2026-12-02 正式发布（Latest）。
+紫序是一款 iOS 应用，当前正式版为 **v5.3.0**，已于 2026-12-02 正式发布（Latest）。**v5.4.0 Aurora** 已于 2026-12-03 发布为预发布版（Pre-release），含原版 RC 与 Aurora 独立版。
 
-LilaShift is an iOS app. The current stable release is **v5.3.0**, published on 2026-12-02 as the Latest release.
+LilaShift is an iOS app. The current stable release is **v5.3.0**, published on 2026-12-02 as the Latest release. **v5.4.0 Aurora** was published on 2026-12-03 as a pre-release, including the standard RC and the standalone Aurora edition.
 
 - 仓库 / Repository: https://github.com/fafa888uk/LilaShift-3.0
 - 下载正式版 / Download (Stable): https://github.com/fafa888uk/LilaShift-3.0/releases
@@ -32,9 +32,9 @@ LilaShift is an iOS app. The current stable release is **v5.3.0**, published on 
 
 ![Status](https://img.shields.io/badge/status-%E6%B5%8B%E8%AF%95%E7%89%88%20Pre--release-A78BFA)
 
-Muse + Codex 多账号管理与双引擎 AI 协同开发平台，技术栈为 Tauri / Rust / Go，并包含 iOS 客户端。当前 **v0.1.0-beta.1 为测试版（Pre-release）**，不是正式版，请按测试版预期使用。
+Muse + Codex 多账号管理与双引擎 AI 协同开发平台，技术栈为 Tauri / Rust / Go，并包含 iOS 客户端。当前 **v0.3.0-rc.1 为测试版（Pre-release）**，已于 2026-12-03 发布，不是正式版，请按测试版预期使用。
 
-DualAgent is a multi-account management and dual-engine AI collaboration platform for Muse + Codex, built with Tauri / Rust / Go with an iOS client. **v0.1.0-beta.1 is a pre-release beta**, not a stable release.
+DualAgent is a multi-account management and dual-engine AI collaboration platform for Muse + Codex, built with Tauri / Rust / Go with an iOS client. **v0.3.0-rc.1, published on 2026-12-03, is a pre-release**, not a stable release.
 
 - 仓库 / Repository: https://github.com/fafa888uk/DualAgent
 - 下载测试版 / Download (Pre-release): https://github.com/fafa888uk/DualAgent/releases
@@ -47,8 +47,8 @@ DualAgent is a multi-account management and dual-engine AI collaboration platfor
 
 Work in progress — no release dates are promised:
 
-- 紫序 LilaShift **5.4.0** — 开发中 / In development
-- DualAgent **v0.1.1 / v0.2.0** — 开发中 / In development
+- 紫序 LilaShift **5.5.0 Aurora Pro** — 开发中 / In development
+- DualAgent **后续版本** — 开发中 / In development
 
 ---
 
